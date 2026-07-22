@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Burrow Connections</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23f5c878'/%3E%3Cpath d='M18 28c0-8 6-14 14-14s14 6 14 14v4H18z' fill='%23b46528'/%3E%3Cpath d='M24 16l-6-8 8 4 4-10 4 10 8-4-6 8' fill='%233d2417'/%3E%3Cpath d='M22 27c4 5 16 5 20 0' stroke='%233d2417' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='27' cy='29' r='2.5' fill='%233d2417'/%3E%3Ccircle cx='37' cy='29' r='2.5' fill='%233d2417'/%3E%3Cpath d='M24 38c4 4 12 4 16 0' stroke='%233d2417' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="top-bar">
+        <div class="brand-wrap">
+          <svg class="rabbit-logo" viewBox="0 0 120 120" aria-hidden="true">
+            <ellipse cx="60" cy="90" rx="28" ry="22" fill="#f7e2b9" />
+            <path d="M42 36c-10-10-22-8-26 4 0 0 6 10 15 10 0 0 2-5 11-14z" fill="#6f4b2b" />
+            <path d="M78 36c10-10 22-8 26 4 0 0-6 10-15 10 0 0-2-5-11-14z" fill="#6f4b2b" />
+            <path d="M36 46c-4 12-4 25 4 34 0 0 8 8 20 8s20-8 20-8c8-9 8-22 4-34-6-11-16-16-24-16s-18 5-24 16z" fill="#f9d5a3" />
+            <ellipse cx="46" cy="56" rx="8" ry="10" fill="#fff5dd" />
+            <ellipse cx="74" cy="56" rx="8" ry="10" fill="#fff5dd" />
+            <circle cx="46" cy="57" r="3" fill="#4b2f1d" />
+            <circle cx="74" cy="57" r="3" fill="#4b2f1d" />
+            <path d="M44 74c6 5 16 5 22 0" stroke="#6f4b2b" stroke-width="3.5" fill="none" stroke-linecap="round" />
+            <path d="M52 38l-6-16" stroke="#6f4b2b" stroke-width="4" stroke-linecap="round" />
+            <path d="M68 38l6-16" stroke="#6f4b2b" stroke-width="4" stroke-linecap="round" />
+          </svg>
+          <div>
+            <h1>Burrow Connections</h1>
+            <p>Find the hidden groups before the fox arrives.</p>
+          </div>
+        </div>
+        <button id="warrenButton" class="ghost-btn">Warren Map</button>
+      </header>
+
+      <main>
+        <section id="level-select-screen" class="screen active"></section>
+        <section id="game-screen" class="screen hidden"></section>
+      </main>
+    </div>
+
+    <div id="overlay" class="overlay hidden" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
